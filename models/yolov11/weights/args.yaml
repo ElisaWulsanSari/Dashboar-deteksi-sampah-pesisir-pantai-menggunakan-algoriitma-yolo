@@ -1,6 +1,6 @@
 task: detect
 mode: train
-model: yolo11s.pt
+model: yolov8s.pt
 data: /content/litter-2/data.yaml
 epochs: 50
 time: null
@@ -13,7 +13,7 @@ cache: false
 device: ""
 workers: 8
 project: /content/drive/MyDrive/UAS_CV_YOLO_Pesisir
-name: model_yolov11s
+name: model_yolov8s
 exist_ok: true
 pretrained: true
 cls_remap: true
@@ -113,4 +113,4 @@ auto_augment: randaugment
 erasing: 0.4
 cfg: null
 tracker: ultralytics-tracker.yaml
-save_dir: /content/drive/MyDrive/UAS_CV_YOLO_Pesisir/model_yolov11s
+save_dir: /content/drive/MyDrive/UAS_CV_YOLO_Pesisir/model_yolov8s
